@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T14:09:07.611Z",
+  "generatedAt": "2026-11-29T14:11:27.427Z",
   "pinned": [
     {
       "name": "fmhy-android",
       "description": "Unofficial Android app for FMHY. The whole wiki on your phone, searchable, with bookmarks, and it works offline.",
       "language": "Kotlin",
-      "pushedAt": "2026-11-28T07:56:59Z",
+      "pushedAt": "2026-11-29T07:36:55Z",
       "url": "https://github.com/omeg4-dev/fmhy-android",
       "accent": "hsl(207 78% 62%)",
       "readmeLine": "FMHY for Android"
