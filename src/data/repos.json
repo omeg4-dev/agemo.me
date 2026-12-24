@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T12:15:34.602Z",
+  "generatedAt": "2026-12-24T12:23:20.441Z",
   "pinned": [
     {
       "name": "fmhy-android",
       "description": "Unofficial Android app for FMHY. The whole wiki on your phone, searchable, with bookmarks, and it works offline.",
       "language": "Kotlin",
-      "pushedAt": "2026-12-23T10:16:36Z",
+      "pushedAt": "2026-12-24T10:33:33Z",
       "url": "https://github.com/omeg4-dev/fmhy-android",
       "accent": "hsl(207 78% 62%)",
       "readmeLine": "FMHY for Android"
@@ -14,7 +14,7 @@
       "name": "magpie",
       "description": "A Wayland clipboard that keeps everything and searches your screenshots by their words, plus a screenshot tool with proper red arrows.",
       "language": "Python",
-      "pushedAt": "2026-12-23T11:52:34Z",
+      "pushedAt": "2026-12-24T08:40:53Z",
       "url": "https://github.com/omeg4-dev/magpie",
       "accent": "hsl(204 78% 62%)",
       "readmeLine": "🐦‍⬛ magpie"
